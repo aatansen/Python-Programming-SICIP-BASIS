@@ -1,8 +1,5 @@
 # Perform Advanced Python Programming
 
-This folder contains small, standalone Python examples for the advanced Python
-programming unit. Each numbered `.py` file focuses on one concept.
-
 ## 1. Implement Common Data Structures and Algorithms
 
 ### 1.1 Common Data Structures
@@ -341,11 +338,3 @@ Files 47 and 48 demonstrate exception chaining and nested exceptions.
 46. [Custom Exception](46.%20Custom%20Exception.py)
 47. [Exception Chaining](47.%20Exception%20Chaining.py)
 48. [Nested Exception](48.%20Nested%20Exception.py)
-
-## Running a File
-
-From this directory, run any file with:
-
-```bash
-python "1. Stack.py"
-```
